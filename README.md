@@ -4,4 +4,4 @@ Este repositorio se utiliza exclusivamente para distribuir las versiones de Revi
 
 No contiene el código fuente de la aplicación.
 
-Las últimas versiones están disponibles en la sección «Versiones».
+Las últimas versiones están disponibles en la sección «Releases».
